@@ -26,11 +26,11 @@
     "@types/react-dom": "^19.0.2",
     "@typescript-eslint/eslint-plugin": "^5.62.0",
     "@typescript-eslint/parser": "^5.62.0",
-    "@vercel/webpack-asset-relocator-loader": "^1.7.3",
+    "@vercel/webpack-asset-relocator-loader": "1.7.3",
     "autoprefixer": "^10.4.20",
     "css-loader": "^6.11.0",
-    "electron": "33.2.1",
-    "electron-builder": "^25.1.8",
+    "electron": "42.11.16",
+    "electron-builder": "^26.18.0",
     "eslint": "^8.57.1",
     "eslint-plugin-import": "^2.31.0",
     "fork-ts-checker-webpack-plugin": "^7.3.0",
@@ -40,7 +40,7 @@
     "tailwindcss": "^3.4.17",
     "ts-loader": "^9.5.1",
     "ts-node": "^10.9.2",
-    "typescript": "~4.5.4"
+    "typescript": "~5.1.6"
   },
   "keywords": [],
   "author": {
@@ -56,5 +56,12 @@
     "react-dom": "^19.0.0",
     "sqlite3": "^5.1.7",
     "uuid": "^11.0.3"
+  },
+  "overrides": {
+    "tar": "^7.5.21",
+    "websocket-driver": "^0.8.3",
+    "external-editor": {
+      "tmp": "^0.2.7"
+    }
   }
 }
