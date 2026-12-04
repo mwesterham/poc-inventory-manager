@@ -18,6 +18,7 @@ const App = () => {
   useEffect(() => {
     const handleOnWriteToFile = (event: any, values: OnWriteToFileResult) => {
       console.log(values);
+      readCSV(); // Re-read only after the write has finished
     };
     window.electronAPI.onWriteToFile(handleOnWriteToFile);
   }, []);
@@ -55,7 +56,6 @@ const App = () => {
 
   const handleFormSubmit = async (fields: FormEntry[]) => {
     await saveToCSV(fields); // Save data to CSV upon submit
-    await readCSV();
   };
 
   return <div className="p-4 space-y-4">
